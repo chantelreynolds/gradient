@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>animations</title>
+        <style>
+            @keyframes example {
+                from {background-color: red;}
+                to {background-color: yellow;}
+            }
+            #grad1 {
+                height: 300px;
+                background-color: red; /* For browsers that do not support gradients */
+                background-image: linear-gradient(to right, red, yellow);
+                animation-name: example;
+                animation-duration: 4s;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="grad1" style="text-align:center;margin:auto;color:#888888;font-size:40x;font-weight:bold">
+            Hello World </div>
+    </body>
+</html>
